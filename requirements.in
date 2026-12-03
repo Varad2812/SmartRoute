@@ -1,0 +1,11 @@
+# Source dependencies for the original Streamlit application.
+# Regenerate requirements.txt with Python 3.12 after testing dependency changes.
+osmnx>=1.6.0
+networkx>=3.0
+folium>=0.14.0
+geopandas>=0.13.0
+shapely>=2.0.0
+scikit-learn>=1.0.0
+streamlit>=1.28.0
+geopy>=2.4.0
+pandas>=2.0.0
